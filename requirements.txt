@@ -2,3 +2,5 @@ pandas
 matplotlib
 jupyter
 ipykernel
+google-genai
+python-dotenv

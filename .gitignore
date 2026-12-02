@@ -23,4 +23,5 @@ env/
 
 # Generated data (we will regenerate it)
 data/raw/*.csv
-data/processed/*.csv
+data/processed/*.cs
+data/processed/*.md
